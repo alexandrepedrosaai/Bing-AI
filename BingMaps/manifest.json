@@ -1,0 +1,13 @@
+{
+  "name": "Bing Maps Galactic Foundation MVP",
+  "version": "0.2.0",
+  "fileCount": 470,
+  "modules": [
+    "WinUI 3",
+    "HoloLens",
+    "OpenXR",
+    "ASP.NET Core APIs",
+    "MVP tests"
+  ],
+  "generatedArtifacts": false
+}
