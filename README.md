@@ -1,6 +1,9 @@
 
 <img width="1023" height="767" alt="Captura de tela 2026-12-11 184830" src="https://github.com/user-attachments/assets/3f9e43b2-1d0c-461d-8311-f8e3a107e5dd" />
 
+<img width="1023" height="676" alt="image" src="https://github.com/user-attachments/assets/f5ff0e8a-63fa-416f-88e7-83b5a3fbae26" />
+
+
 https://github.com/user-attachments/assets/4cac3f54-4f67-43c1-a600-95e26115d576
 
 
