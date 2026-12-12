@@ -1,0 +1,1 @@
+{"name":"bing-maps-galactic-web","private":true,"scripts":{"build":"tsc -p tsconfig.json"},"devDependencies":{"typescript":"^5.7.0"}}
