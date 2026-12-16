@@ -1,0 +1,1 @@
+export type FusionIntent={query:string;mode:'explore'|'navigate'|'twin';location?:{latitude:number;longitude:number}}; export type AgentEvent={agent:string;kind:string;payload:unknown;correlationId:string};

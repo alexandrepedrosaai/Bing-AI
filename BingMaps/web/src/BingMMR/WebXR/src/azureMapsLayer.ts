@@ -1,0 +1,1 @@
+import * as atlas from 'azure-maps-control'; export function addGalacticLayer(map:atlas.Map){const renderer:atlas.WebGLRenderer={renderingMode:'3d',onAdd:(_map,gl)=>{gl.enable(gl.DEPTH_TEST);},render:(gl,_matrix)=>{gl.clearColor(0.01,0.02,0.06,1);}}; map.layers.add(new atlas.layer.WebGLLayer('galactic-xr',renderer));}

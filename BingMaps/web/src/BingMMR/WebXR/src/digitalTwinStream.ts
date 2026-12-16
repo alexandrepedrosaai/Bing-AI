@@ -1,0 +1,1 @@
+export type TwinMeasurement={twinId:string;timestamp:string;measurements:Record<string,number>}; export class DigitalTwinStream extends EventTarget{push(value:TwinMeasurement){this.dispatchEvent(new CustomEvent('measurement',{detail:value}));}}
