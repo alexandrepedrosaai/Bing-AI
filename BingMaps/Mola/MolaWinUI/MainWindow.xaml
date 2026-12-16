@@ -1,0 +1,5 @@
+<Window x:Class="Galactic.Mola.WinUI.MainWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Title="MOLA Polar Tile Explorer">
+<Grid Padding="20" RowSpacing="12"><Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="*"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+<StackPanel Orientation="Horizontal" Spacing="8"><TextBox x:Name="PathBox" Width="560" PlaceholderText="Path to a MOLA polar .IMG file"/><ComboBox x:Name="HemisphereBox" Width="120" SelectedIndex="0"><x:String>North</x:String><x:String>South</x:String></ComboBox><Button Content="Load tile" Click="Load_Click"/></StackPanel>
+<Border Grid.Row="1" Background="#10141C" CornerRadius="8"><Image x:Name="TileImage" Stretch="Uniform"/></Border>
+<TextBlock Grid.Row="2" x:Name="StatusText" Text="Select a polar raster." TextWrapping="Wrap"/></Grid></Window>
