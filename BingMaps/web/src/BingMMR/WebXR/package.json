@@ -1,0 +1,1 @@
+{"name":"galactic-copilot-webxr","private":true,"type":"module","scripts":{"build":"tsc -p tsconfig.json","test":"vitest run"},"dependencies":{"azure-maps-control":"^3.7.2"},"devDependencies":{"typescript":"^5.7.2","vite":"^6.0.1","vitest":"^2.1.8"}}

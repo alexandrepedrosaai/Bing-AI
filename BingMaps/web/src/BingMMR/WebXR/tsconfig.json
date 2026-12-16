@@ -1,0 +1,1 @@
+{"compilerOptions":{"target":"ES2022","module":"ES2022","strict":true,"outDir":"dist","moduleResolution":"Bundler","lib":["ES2022","DOM"]},"include":["src/**/*.ts"]}
