@@ -1,0 +1,14 @@
+openapi: 3.1.0
+info: {title: Copilot Fusion Agent Contracts, version: 0.1.0}
+paths:
+  /v1/agents/{agent}/execute:
+    post:
+      parameters:
+        - {name: agent, in: path, required: true, schema: {type: string, enum: [search,maps,navigation,digital-twin,learning-broker,planner]}}
+      requestBody: {required: true, content: {application/json: {schema: {$ref: '#/components/schemas/AgentRequest'}}}}
+      responses: {'200': {description: Agent response, content: {application/json: {schema: {$ref: '#/components/schemas/AgentResponse'}}}}}
+components:
+  schemas:
+    AgentRequest: {type: object, required: [query,locale,sessionId,provenance], properties: {query: {type: string}, locale: {type: string}, sessionId: {type: string}, provenance: {$ref: '#/components/schemas/Provenance'}}}
+    AgentResponse: {type: object, required: [agent,summary,citations,provenance], properties: {agent: {type: string}, summary: {type: string}, citations: {type: array, items: {type: string}}, provenance: {$ref: '#/components/schemas/Provenance'}}}
+    Provenance: {type: object, required: [source,correlationId,timestamp], properties: {source: {type: string}, correlationId: {type: string}, timestamp: {type: string, format: date-time}}}

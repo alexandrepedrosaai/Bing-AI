@@ -1,0 +1,22 @@
+name: build-test
+on: [push, pull_request]
+jobs:
+  dotnet:
+    strategy: {matrix: {os: [windows-latest, ubuntu-latest, macos-latest], rid: [win-x64, linux-x64, osx-x64]}}
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with: {dotnet-version: '8.0.x'}
+      - shell: pwsh
+        run: ./powershell/build.ps1 -Rid ${{ matrix.rid }}
+  windows-arm64:
+    runs-on: windows-11-arm
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with: {dotnet-version: '8.0.x'}
+      - shell: pwsh
+        run: ./powershell/build.ps1 -Rid win-arm64
+      - shell: pwsh
+        run: ./powershell/validate.ps1

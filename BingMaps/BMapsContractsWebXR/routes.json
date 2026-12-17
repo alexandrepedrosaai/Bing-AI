@@ -1,0 +1,7 @@
+{
+  "routes": [
+    {"id":"city-walk","mode":"walking","name":"City landmarks","points":[[-43.94,-19.92],[-43.935,-19.918],[-43.93,-19.915]],"color":"#46a7ff"},
+    {"id":"metro-transfer","mode":"transit","name":"Transit transfer","points":[[-43.95,-19.93],[-43.94,-19.92],[-43.925,-19.91]],"color":"#8ed081"},
+    {"id":"orbital-demo","mode":"xr-flight","name":"XR altitude transition","points":[[-43.94,-19.92],[-43.94,-10.0],[-43.94,0.0]],"color":"#d6a6ff"}
+  ]
+}

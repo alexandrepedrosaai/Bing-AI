@@ -1,0 +1,2 @@
+using Fusion.Contracts; using Xunit;
+public class ContractTests { [Fact] public void Provenance_is_preserved(){var p=new Provenance("mock","c1",DateTimeOffset.UnixEpoch);var r=new SearchAgentRequest("Mars","en-US","s1",p);Assert.Equal("mock",r.Provenance.Source);} [Fact] public void Navigation_defaults_to_walk(){var p=new Provenance("mock","c2",DateTimeOffset.UnixEpoch);var r=new NavigationAgentRequest("Home","en-US","s",p);Assert.Equal("walk",r.Mode);} }
