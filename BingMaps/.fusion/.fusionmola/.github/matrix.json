@@ -1,0 +1,705 @@
+{
+  "version": "1.0",
+  "notebooks": [
+    {
+      "id": 1,
+      "family": "phase_coherence",
+      "scenario": "baseline",
+      "path": "notebooks/phase_coherence/001_baseline.ipynb",
+      "seed": 202601
+    },
+    {
+      "id": 2,
+      "family": "phase_coherence",
+      "scenario": "low_noise",
+      "path": "notebooks/phase_coherence/002_low_noise.ipynb",
+      "seed": 202602
+    },
+    {
+      "id": 3,
+      "family": "phase_coherence",
+      "scenario": "high_noise",
+      "path": "notebooks/phase_coherence/003_high_noise.ipynb",
+      "seed": 202603
+    },
+    {
+      "id": 4,
+      "family": "phase_coherence",
+      "scenario": "small_system",
+      "path": "notebooks/phase_coherence/004_small_system.ipynb",
+      "seed": 202604
+    },
+    {
+      "id": 5,
+      "family": "phase_coherence",
+      "scenario": "large_system",
+      "path": "notebooks/phase_coherence/005_large_system.ipynb",
+      "seed": 202605
+    },
+    {
+      "id": 6,
+      "family": "phase_coherence",
+      "scenario": "slow_dynamics",
+      "path": "notebooks/phase_coherence/006_slow_dynamics.ipynb",
+      "seed": 202606
+    },
+    {
+      "id": 7,
+      "family": "phase_coherence",
+      "scenario": "fast_dynamics",
+      "path": "notebooks/phase_coherence/007_fast_dynamics.ipynb",
+      "seed": 202607
+    },
+    {
+      "id": 8,
+      "family": "phase_coherence",
+      "scenario": "sparse",
+      "path": "notebooks/phase_coherence/008_sparse.ipynb",
+      "seed": 202608
+    },
+    {
+      "id": 9,
+      "family": "phase_coherence",
+      "scenario": "dense",
+      "path": "notebooks/phase_coherence/009_dense.ipynb",
+      "seed": 202609
+    },
+    {
+      "id": 10,
+      "family": "phase_coherence",
+      "scenario": "stress",
+      "path": "notebooks/phase_coherence/010_stress.ipynb",
+      "seed": 202610
+    },
+    {
+      "id": 11,
+      "family": "coupled_oscillators",
+      "scenario": "baseline",
+      "path": "notebooks/coupled_oscillators/011_baseline.ipynb",
+      "seed": 202611
+    },
+    {
+      "id": 12,
+      "family": "coupled_oscillators",
+      "scenario": "low_noise",
+      "path": "notebooks/coupled_oscillators/012_low_noise.ipynb",
+      "seed": 202612
+    },
+    {
+      "id": 13,
+      "family": "coupled_oscillators",
+      "scenario": "high_noise",
+      "path": "notebooks/coupled_oscillators/013_high_noise.ipynb",
+      "seed": 202613
+    },
+    {
+      "id": 14,
+      "family": "coupled_oscillators",
+      "scenario": "small_system",
+      "path": "notebooks/coupled_oscillators/014_small_system.ipynb",
+      "seed": 202614
+    },
+    {
+      "id": 15,
+      "family": "coupled_oscillators",
+      "scenario": "large_system",
+      "path": "notebooks/coupled_oscillators/015_large_system.ipynb",
+      "seed": 202615
+    },
+    {
+      "id": 16,
+      "family": "coupled_oscillators",
+      "scenario": "slow_dynamics",
+      "path": "notebooks/coupled_oscillators/016_slow_dynamics.ipynb",
+      "seed": 202616
+    },
+    {
+      "id": 17,
+      "family": "coupled_oscillators",
+      "scenario": "fast_dynamics",
+      "path": "notebooks/coupled_oscillators/017_fast_dynamics.ipynb",
+      "seed": 202617
+    },
+    {
+      "id": 18,
+      "family": "coupled_oscillators",
+      "scenario": "sparse",
+      "path": "notebooks/coupled_oscillators/018_sparse.ipynb",
+      "seed": 202618
+    },
+    {
+      "id": 19,
+      "family": "coupled_oscillators",
+      "scenario": "dense",
+      "path": "notebooks/coupled_oscillators/019_dense.ipynb",
+      "seed": 202619
+    },
+    {
+      "id": 20,
+      "family": "coupled_oscillators",
+      "scenario": "stress",
+      "path": "notebooks/coupled_oscillators/020_stress.ipynb",
+      "seed": 202620
+    },
+    {
+      "id": 21,
+      "family": "majorana_spectrum",
+      "scenario": "baseline",
+      "path": "notebooks/majorana_spectrum/021_baseline.ipynb",
+      "seed": 202621
+    },
+    {
+      "id": 22,
+      "family": "majorana_spectrum",
+      "scenario": "low_noise",
+      "path": "notebooks/majorana_spectrum/022_low_noise.ipynb",
+      "seed": 202622
+    },
+    {
+      "id": 23,
+      "family": "majorana_spectrum",
+      "scenario": "high_noise",
+      "path": "notebooks/majorana_spectrum/023_high_noise.ipynb",
+      "seed": 202623
+    },
+    {
+      "id": 24,
+      "family": "majorana_spectrum",
+      "scenario": "small_system",
+      "path": "notebooks/majorana_spectrum/024_small_system.ipynb",
+      "seed": 202624
+    },
+    {
+      "id": 25,
+      "family": "majorana_spectrum",
+      "scenario": "large_system",
+      "path": "notebooks/majorana_spectrum/025_large_system.ipynb",
+      "seed": 202625
+    },
+    {
+      "id": 26,
+      "family": "majorana_spectrum",
+      "scenario": "slow_dynamics",
+      "path": "notebooks/majorana_spectrum/026_slow_dynamics.ipynb",
+      "seed": 202626
+    },
+    {
+      "id": 27,
+      "family": "majorana_spectrum",
+      "scenario": "fast_dynamics",
+      "path": "notebooks/majorana_spectrum/027_fast_dynamics.ipynb",
+      "seed": 202627
+    },
+    {
+      "id": 28,
+      "family": "majorana_spectrum",
+      "scenario": "sparse",
+      "path": "notebooks/majorana_spectrum/028_sparse.ipynb",
+      "seed": 202628
+    },
+    {
+      "id": 29,
+      "family": "majorana_spectrum",
+      "scenario": "dense",
+      "path": "notebooks/majorana_spectrum/029_dense.ipynb",
+      "seed": 202629
+    },
+    {
+      "id": 30,
+      "family": "majorana_spectrum",
+      "scenario": "stress",
+      "path": "notebooks/majorana_spectrum/030_stress.ipynb",
+      "seed": 202630
+    },
+    {
+      "id": 31,
+      "family": "spectral_gap",
+      "scenario": "baseline",
+      "path": "notebooks/spectral_gap/031_baseline.ipynb",
+      "seed": 202631
+    },
+    {
+      "id": 32,
+      "family": "spectral_gap",
+      "scenario": "low_noise",
+      "path": "notebooks/spectral_gap/032_low_noise.ipynb",
+      "seed": 202632
+    },
+    {
+      "id": 33,
+      "family": "spectral_gap",
+      "scenario": "high_noise",
+      "path": "notebooks/spectral_gap/033_high_noise.ipynb",
+      "seed": 202633
+    },
+    {
+      "id": 34,
+      "family": "spectral_gap",
+      "scenario": "small_system",
+      "path": "notebooks/spectral_gap/034_small_system.ipynb",
+      "seed": 202634
+    },
+    {
+      "id": 35,
+      "family": "spectral_gap",
+      "scenario": "large_system",
+      "path": "notebooks/spectral_gap/035_large_system.ipynb",
+      "seed": 202635
+    },
+    {
+      "id": 36,
+      "family": "spectral_gap",
+      "scenario": "slow_dynamics",
+      "path": "notebooks/spectral_gap/036_slow_dynamics.ipynb",
+      "seed": 202636
+    },
+    {
+      "id": 37,
+      "family": "spectral_gap",
+      "scenario": "fast_dynamics",
+      "path": "notebooks/spectral_gap/037_fast_dynamics.ipynb",
+      "seed": 202637
+    },
+    {
+      "id": 38,
+      "family": "spectral_gap",
+      "scenario": "sparse",
+      "path": "notebooks/spectral_gap/038_sparse.ipynb",
+      "seed": 202638
+    },
+    {
+      "id": 39,
+      "family": "spectral_gap",
+      "scenario": "dense",
+      "path": "notebooks/spectral_gap/039_dense.ipynb",
+      "seed": 202639
+    },
+    {
+      "id": 40,
+      "family": "spectral_gap",
+      "scenario": "stress",
+      "path": "notebooks/spectral_gap/040_stress.ipynb",
+      "seed": 202640
+    },
+    {
+      "id": 41,
+      "family": "q_learning",
+      "scenario": "baseline",
+      "path": "notebooks/q_learning/041_baseline.ipynb",
+      "seed": 202641
+    },
+    {
+      "id": 42,
+      "family": "q_learning",
+      "scenario": "low_noise",
+      "path": "notebooks/q_learning/042_low_noise.ipynb",
+      "seed": 202642
+    },
+    {
+      "id": 43,
+      "family": "q_learning",
+      "scenario": "high_noise",
+      "path": "notebooks/q_learning/043_high_noise.ipynb",
+      "seed": 202643
+    },
+    {
+      "id": 44,
+      "family": "q_learning",
+      "scenario": "small_system",
+      "path": "notebooks/q_learning/044_small_system.ipynb",
+      "seed": 202644
+    },
+    {
+      "id": 45,
+      "family": "q_learning",
+      "scenario": "large_system",
+      "path": "notebooks/q_learning/045_large_system.ipynb",
+      "seed": 202645
+    },
+    {
+      "id": 46,
+      "family": "q_learning",
+      "scenario": "slow_dynamics",
+      "path": "notebooks/q_learning/046_slow_dynamics.ipynb",
+      "seed": 202646
+    },
+    {
+      "id": 47,
+      "family": "q_learning",
+      "scenario": "fast_dynamics",
+      "path": "notebooks/q_learning/047_fast_dynamics.ipynb",
+      "seed": 202647
+    },
+    {
+      "id": 48,
+      "family": "q_learning",
+      "scenario": "sparse",
+      "path": "notebooks/q_learning/048_sparse.ipynb",
+      "seed": 202648
+    },
+    {
+      "id": 49,
+      "family": "q_learning",
+      "scenario": "dense",
+      "path": "notebooks/q_learning/049_dense.ipynb",
+      "seed": 202649
+    },
+    {
+      "id": 50,
+      "family": "q_learning",
+      "scenario": "stress",
+      "path": "notebooks/q_learning/050_stress.ipynb",
+      "seed": 202650
+    },
+    {
+      "id": 51,
+      "family": "hash_attestation",
+      "scenario": "baseline",
+      "path": "notebooks/hash_attestation/051_baseline.ipynb",
+      "seed": 202651
+    },
+    {
+      "id": 52,
+      "family": "hash_attestation",
+      "scenario": "low_noise",
+      "path": "notebooks/hash_attestation/052_low_noise.ipynb",
+      "seed": 202652
+    },
+    {
+      "id": 53,
+      "family": "hash_attestation",
+      "scenario": "high_noise",
+      "path": "notebooks/hash_attestation/053_high_noise.ipynb",
+      "seed": 202653
+    },
+    {
+      "id": 54,
+      "family": "hash_attestation",
+      "scenario": "small_system",
+      "path": "notebooks/hash_attestation/054_small_system.ipynb",
+      "seed": 202654
+    },
+    {
+      "id": 55,
+      "family": "hash_attestation",
+      "scenario": "large_system",
+      "path": "notebooks/hash_attestation/055_large_system.ipynb",
+      "seed": 202655
+    },
+    {
+      "id": 56,
+      "family": "hash_attestation",
+      "scenario": "slow_dynamics",
+      "path": "notebooks/hash_attestation/056_slow_dynamics.ipynb",
+      "seed": 202656
+    },
+    {
+      "id": 57,
+      "family": "hash_attestation",
+      "scenario": "fast_dynamics",
+      "path": "notebooks/hash_attestation/057_fast_dynamics.ipynb",
+      "seed": 202657
+    },
+    {
+      "id": 58,
+      "family": "hash_attestation",
+      "scenario": "sparse",
+      "path": "notebooks/hash_attestation/058_sparse.ipynb",
+      "seed": 202658
+    },
+    {
+      "id": 59,
+      "family": "hash_attestation",
+      "scenario": "dense",
+      "path": "notebooks/hash_attestation/059_dense.ipynb",
+      "seed": 202659
+    },
+    {
+      "id": 60,
+      "family": "hash_attestation",
+      "scenario": "stress",
+      "path": "notebooks/hash_attestation/060_stress.ipynb",
+      "seed": 202660
+    },
+    {
+      "id": 61,
+      "family": "galactic_graph",
+      "scenario": "baseline",
+      "path": "notebooks/galactic_graph/061_baseline.ipynb",
+      "seed": 202661
+    },
+    {
+      "id": 62,
+      "family": "galactic_graph",
+      "scenario": "low_noise",
+      "path": "notebooks/galactic_graph/062_low_noise.ipynb",
+      "seed": 202662
+    },
+    {
+      "id": 63,
+      "family": "galactic_graph",
+      "scenario": "high_noise",
+      "path": "notebooks/galactic_graph/063_high_noise.ipynb",
+      "seed": 202663
+    },
+    {
+      "id": 64,
+      "family": "galactic_graph",
+      "scenario": "small_system",
+      "path": "notebooks/galactic_graph/064_small_system.ipynb",
+      "seed": 202664
+    },
+    {
+      "id": 65,
+      "family": "galactic_graph",
+      "scenario": "large_system",
+      "path": "notebooks/galactic_graph/065_large_system.ipynb",
+      "seed": 202665
+    },
+    {
+      "id": 66,
+      "family": "galactic_graph",
+      "scenario": "slow_dynamics",
+      "path": "notebooks/galactic_graph/066_slow_dynamics.ipynb",
+      "seed": 202666
+    },
+    {
+      "id": 67,
+      "family": "galactic_graph",
+      "scenario": "fast_dynamics",
+      "path": "notebooks/galactic_graph/067_fast_dynamics.ipynb",
+      "seed": 202667
+    },
+    {
+      "id": 68,
+      "family": "galactic_graph",
+      "scenario": "sparse",
+      "path": "notebooks/galactic_graph/068_sparse.ipynb",
+      "seed": 202668
+    },
+    {
+      "id": 69,
+      "family": "galactic_graph",
+      "scenario": "dense",
+      "path": "notebooks/galactic_graph/069_dense.ipynb",
+      "seed": 202669
+    },
+    {
+      "id": 70,
+      "family": "galactic_graph",
+      "scenario": "stress",
+      "path": "notebooks/galactic_graph/070_stress.ipynb",
+      "seed": 202670
+    },
+    {
+      "id": 71,
+      "family": "orbit_kinematics",
+      "scenario": "baseline",
+      "path": "notebooks/orbit_kinematics/071_baseline.ipynb",
+      "seed": 202671
+    },
+    {
+      "id": 72,
+      "family": "orbit_kinematics",
+      "scenario": "low_noise",
+      "path": "notebooks/orbit_kinematics/072_low_noise.ipynb",
+      "seed": 202672
+    },
+    {
+      "id": 73,
+      "family": "orbit_kinematics",
+      "scenario": "high_noise",
+      "path": "notebooks/orbit_kinematics/073_high_noise.ipynb",
+      "seed": 202673
+    },
+    {
+      "id": 74,
+      "family": "orbit_kinematics",
+      "scenario": "small_system",
+      "path": "notebooks/orbit_kinematics/074_small_system.ipynb",
+      "seed": 202674
+    },
+    {
+      "id": 75,
+      "family": "orbit_kinematics",
+      "scenario": "large_system",
+      "path": "notebooks/orbit_kinematics/075_large_system.ipynb",
+      "seed": 202675
+    },
+    {
+      "id": 76,
+      "family": "orbit_kinematics",
+      "scenario": "slow_dynamics",
+      "path": "notebooks/orbit_kinematics/076_slow_dynamics.ipynb",
+      "seed": 202676
+    },
+    {
+      "id": 77,
+      "family": "orbit_kinematics",
+      "scenario": "fast_dynamics",
+      "path": "notebooks/orbit_kinematics/077_fast_dynamics.ipynb",
+      "seed": 202677
+    },
+    {
+      "id": 78,
+      "family": "orbit_kinematics",
+      "scenario": "sparse",
+      "path": "notebooks/orbit_kinematics/078_sparse.ipynb",
+      "seed": 202678
+    },
+    {
+      "id": 79,
+      "family": "orbit_kinematics",
+      "scenario": "dense",
+      "path": "notebooks/orbit_kinematics/079_dense.ipynb",
+      "seed": 202679
+    },
+    {
+      "id": 80,
+      "family": "orbit_kinematics",
+      "scenario": "stress",
+      "path": "notebooks/orbit_kinematics/080_stress.ipynb",
+      "seed": 202680
+    },
+    {
+      "id": 81,
+      "family": "mola_polar_math",
+      "scenario": "baseline",
+      "path": "notebooks/mola_polar_math/081_baseline.ipynb",
+      "seed": 202681
+    },
+    {
+      "id": 82,
+      "family": "mola_polar_math",
+      "scenario": "low_noise",
+      "path": "notebooks/mola_polar_math/082_low_noise.ipynb",
+      "seed": 202682
+    },
+    {
+      "id": 83,
+      "family": "mola_polar_math",
+      "scenario": "high_noise",
+      "path": "notebooks/mola_polar_math/083_high_noise.ipynb",
+      "seed": 202683
+    },
+    {
+      "id": 84,
+      "family": "mola_polar_math",
+      "scenario": "small_system",
+      "path": "notebooks/mola_polar_math/084_small_system.ipynb",
+      "seed": 202684
+    },
+    {
+      "id": 85,
+      "family": "mola_polar_math",
+      "scenario": "large_system",
+      "path": "notebooks/mola_polar_math/085_large_system.ipynb",
+      "seed": 202685
+    },
+    {
+      "id": 86,
+      "family": "mola_polar_math",
+      "scenario": "slow_dynamics",
+      "path": "notebooks/mola_polar_math/086_slow_dynamics.ipynb",
+      "seed": 202686
+    },
+    {
+      "id": 87,
+      "family": "mola_polar_math",
+      "scenario": "fast_dynamics",
+      "path": "notebooks/mola_polar_math/087_fast_dynamics.ipynb",
+      "seed": 202687
+    },
+    {
+      "id": 88,
+      "family": "mola_polar_math",
+      "scenario": "sparse",
+      "path": "notebooks/mola_polar_math/088_sparse.ipynb",
+      "seed": 202688
+    },
+    {
+      "id": 89,
+      "family": "mola_polar_math",
+      "scenario": "dense",
+      "path": "notebooks/mola_polar_math/089_dense.ipynb",
+      "seed": 202689
+    },
+    {
+      "id": 90,
+      "family": "mola_polar_math",
+      "scenario": "stress",
+      "path": "notebooks/mola_polar_math/090_stress.ipynb",
+      "seed": 202690
+    },
+    {
+      "id": 91,
+      "family": "agent_fusion",
+      "scenario": "baseline",
+      "path": "notebooks/agent_fusion/091_baseline.ipynb",
+      "seed": 202691
+    },
+    {
+      "id": 92,
+      "family": "agent_fusion",
+      "scenario": "low_noise",
+      "path": "notebooks/agent_fusion/092_low_noise.ipynb",
+      "seed": 202692
+    },
+    {
+      "id": 93,
+      "family": "agent_fusion",
+      "scenario": "high_noise",
+      "path": "notebooks/agent_fusion/093_high_noise.ipynb",
+      "seed": 202693
+    },
+    {
+      "id": 94,
+      "family": "agent_fusion",
+      "scenario": "small_system",
+      "path": "notebooks/agent_fusion/094_small_system.ipynb",
+      "seed": 202694
+    },
+    {
+      "id": 95,
+      "family": "agent_fusion",
+      "scenario": "large_system",
+      "path": "notebooks/agent_fusion/095_large_system.ipynb",
+      "seed": 202695
+    },
+    {
+      "id": 96,
+      "family": "agent_fusion",
+      "scenario": "slow_dynamics",
+      "path": "notebooks/agent_fusion/096_slow_dynamics.ipynb",
+      "seed": 202696
+    },
+    {
+      "id": 97,
+      "family": "agent_fusion",
+      "scenario": "fast_dynamics",
+      "path": "notebooks/agent_fusion/097_fast_dynamics.ipynb",
+      "seed": 202697
+    },
+    {
+      "id": 98,
+      "family": "agent_fusion",
+      "scenario": "sparse",
+      "path": "notebooks/agent_fusion/098_sparse.ipynb",
+      "seed": 202698
+    },
+    {
+      "id": 99,
+      "family": "agent_fusion",
+      "scenario": "dense",
+      "path": "notebooks/agent_fusion/099_dense.ipynb",
+      "seed": 202699
+    },
+    {
+      "id": 100,
+      "family": "agent_fusion",
+      "scenario": "stress",
+      "path": "notebooks/agent_fusion/100_stress.ipynb",
+      "seed": 202700
+    }
+  ]
+}
