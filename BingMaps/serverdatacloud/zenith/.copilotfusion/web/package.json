@@ -1,0 +1,13 @@
+{
+  "name": "zenith-mock-maps",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "typescript": "~5.6.3"
+  }
+}

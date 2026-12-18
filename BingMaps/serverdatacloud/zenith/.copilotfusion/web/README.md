@@ -1,0 +1,1 @@
+Run `npm install`, then `npm run check && npm run build`; serve the `web` directory with `python3 -m http.server 8000`, opening `http://localhost:8000`. The map uses drawings and synthetic positions only. No actual XR headset API is required for this mock visualization. The production XR transport would require secure contexts, device feature detection and a separate renderer.
