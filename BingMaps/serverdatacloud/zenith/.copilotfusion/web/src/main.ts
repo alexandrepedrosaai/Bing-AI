@@ -1,0 +1,5 @@
+type Point={x:number,y:number};type Scenario={name:string;points:Point[];description:string};
+const scenarios:Record<string,Scenario>={city:{name:'City walking',points:[{x:40,y:270},{x:130,y:230},{x:190,y:250},{x:340,y:110},{x:500,y:90}],description:'Synthetic urban path; not for real navigation.'},polar:{name:'Polar exploration',points:[{x:300,y:320},{x:270,y:240},{x:330,y:160},{x:300,y:75},{x:300,y:35}],description:'Synthetic Mars polar traversal; not MOLA coordinates.'}};
+const select=document.querySelector<HTMLSelectElement>('#route')!;const svg=document.querySelector<SVGSVGElement>('#map')!;const desc=document.querySelector<HTMLElement>('#desc')!;
+function draw(){const s=scenarios[select.value]??scenarios.city;const path=document.createElementNS('http://www.w3.org/2000/svg','polyline');path.setAttribute('points',s.points.map(p=>`${p.x},${p.y}`).join(' '));path.setAttribute('stroke','#4ee3ca');path.setAttribute('fill','none');path.setAttribute('stroke-width','5');svg.replaceChildren(path);desc.textContent=`${s.name}: ${s.description}`;}
+document.querySelector('#draw')!.addEventListener('click',draw);draw();
