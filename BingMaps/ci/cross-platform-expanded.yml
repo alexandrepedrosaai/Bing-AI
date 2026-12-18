@@ -1,0 +1,26 @@
+name: cross-platform-expanded
+on: [push, pull_request]
+jobs:
+  portable:
+    strategy:
+      matrix:
+        os: [windows-latest, ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with: { dotnet-version: '8.0.x' }
+      - shell: pwsh
+        run: ./powershell/test-contracts.ps1
+      - shell: pwsh
+        run: ./powershell/check-routes.ps1
+  windows-arm64:
+    runs-on: windows-11-arm
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with: { dotnet-version: '8.0.x' }
+      - shell: pwsh
+        run: ./powershell/test-contracts.ps1
+      - shell: pwsh
+        run: dotnet publish ./src/Fusion.Contracts/Fusion.Contracts.csproj -c Release -r win-arm64 --self-contained false
