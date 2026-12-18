@@ -1,0 +1,142 @@
+{
+  "fileCountExcludingManifest": 34,
+  "totalLinesExcludingManifest": 394,
+  "files": [
+    {
+      "path": ".github/workflows/ci.yml",
+      "lines": 43
+    },
+    {
+      "path": "LICENSE-NOTICE.md",
+      "lines": 1
+    },
+    {
+      "path": "README.md",
+      "lines": 29
+    },
+    {
+      "path": "docs/API_CONTRACT.md",
+      "lines": 11
+    },
+    {
+      "path": "docs/AZURE_PLACEMENT.md",
+      "lines": 11
+    },
+    {
+      "path": "docs/FUSION_AGENTS.md",
+      "lines": 11
+    },
+    {
+      "path": "docs/MOLA_DATA.md",
+      "lines": 11
+    },
+    {
+      "path": "docs/VALIDATION.md",
+      "lines": 12
+    },
+    {
+      "path": "docs/WINDOWS_WSL_ARM64.md",
+      "lines": 11
+    },
+    {
+      "path": "dotnet/Fusion.Api/Contracts.cs",
+      "lines": 8
+    },
+    {
+      "path": "dotnet/Fusion.Api/Fusion.Api.csproj",
+      "lines": 1
+    },
+    {
+      "path": "dotnet/Fusion.Api/Program.cs",
+      "lines": 20
+    },
+    {
+      "path": "dotnet/Fusion.Api/Services.cs",
+      "lines": 22
+    },
+    {
+      "path": "dotnet/Fusion.Tests/Fusion.Tests.csproj",
+      "lines": 1
+    },
+    {
+      "path": "dotnet/Fusion.Tests/ServicesTests.cs",
+      "lines": 12
+    },
+    {
+      "path": "go/cmd/zenith/main.go",
+      "lines": 11
+    },
+    {
+      "path": "go/go.mod",
+      "lines": 3
+    },
+    {
+      "path": "go/mola/polar.go",
+      "lines": 17
+    },
+    {
+      "path": "go/mola/raster.go",
+      "lines": 51
+    },
+    {
+      "path": "go/mola/raster_test.go",
+      "lines": 14
+    },
+    {
+      "path": "go/search/search.go",
+      "lines": 11
+    },
+    {
+      "path": "go/search/search_test.go",
+      "lines": 4
+    },
+    {
+      "path": "infra/app.bicep",
+      "lines": 21
+    },
+    {
+      "path": "native/aarch64/accumulate.S",
+      "lines": 16
+    },
+    {
+      "path": "native/aarch64/test.c",
+      "lines": 5
+    },
+    {
+      "path": "samples/mola-global.example.json",
+      "lines": 1
+    },
+    {
+      "path": "samples/mola-polar.example.json",
+      "lines": 1
+    },
+    {
+      "path": "scripts/azure-whatif.ps1",
+      "lines": 6
+    },
+    {
+      "path": "scripts/build-arm64-wsl.sh",
+      "lines": 7
+    },
+    {
+      "path": "scripts/build.ps1",
+      "lines": 9
+    },
+    {
+      "path": "web/index.html",
+      "lines": 1
+    },
+    {
+      "path": "web/package.json",
+      "lines": 1
+    },
+    {
+      "path": "web/src/main.ts",
+      "lines": 10
+    },
+    {
+      "path": "web/tsconfig.json",
+      "lines": 1
+    }
+  ]
+}
