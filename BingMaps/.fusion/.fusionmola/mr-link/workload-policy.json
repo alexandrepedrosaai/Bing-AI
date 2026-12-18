@@ -1,0 +1,22 @@
+{
+  "execution": {
+    "molaRaster": "windows-pc-or-authorized-azure-vm",
+    "agentOrchestration": "protected-api",
+    "mrLink": "user-controlled-desktop-stream-only"
+  },
+  "constraints": {
+    "privateApi": false,
+    "requiresEntra": true,
+    "allowUnconsentedAgentTransfer": false
+  },
+  "profiles": [
+    {
+      "name": "pc-local",
+      "latencyGoalMs": 50
+    },
+    {
+      "name": "azure-ai-optional",
+      "latencyGoalMs": 200
+    }
+  ]
+}
