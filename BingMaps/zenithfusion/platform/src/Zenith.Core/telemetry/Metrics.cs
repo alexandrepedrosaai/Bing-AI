@@ -1,0 +1,1 @@
+using System.Diagnostics.Metrics;namespace Zenith.Core.Telemetry;public static class Metrics {public static readonly Meter Meter=new("Zenith.Fusion");public static readonly Counter<long> Jobs=Meter.CreateCounter<long>("zenith.jobs");}
