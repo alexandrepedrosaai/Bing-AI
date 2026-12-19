@@ -1,1 +1,1 @@
-Each subfiles/NNN.zip is 400-1600 KiB and contains one unchanged original file plus SIZE_FIXTURE.bin. Random fixture bytes exist solely to satisfy archive sizing; they are not code. Extract original files using MANIFEST.json paths.
+
