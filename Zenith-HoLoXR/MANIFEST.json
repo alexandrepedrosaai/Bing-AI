@@ -1,0 +1,460 @@
+{
+  "description": "Original files preserved in nested ZIPs; each nested ZIP includes nonfunctional random size fixture.",
+  "files": [
+    {
+      "archive": "subfiles/001.zip",
+      "original_path": "README.md",
+      "original_bytes": 629,
+      "nested_archive_bytes": 441494,
+      "original_sha256": "c020933125f8d137b4660d3c5bb0795eb150f168c33c356203c93d1e2d927f59"
+    },
+    {
+      "archive": "subfiles/002.zip",
+      "original_path": "README_EXPANSION.md",
+      "original_bytes": 305,
+      "nested_archive_bytes": 441190,
+      "original_sha256": "9b6a8f442e2f5c0cee53a0f9f38efdb1266c6dd17f2eeaa21e01da5f891ae77c"
+    },
+    {
+      "archive": "subfiles/003.zip",
+      "original_path": "README_EXPANSION_2.md",
+      "original_bytes": 407,
+      "nested_archive_bytes": 441296,
+      "original_sha256": "83c175c862ecf64192622689697b4662c8aa4ea6d50dc2e24d5792f96d9f2ace"
+    },
+    {
+      "archive": "subfiles/004.zip",
+      "original_path": "README_PERSISTENCE_EXPANSION.md",
+      "original_bytes": 271,
+      "nested_archive_bytes": 441180,
+      "original_sha256": "56a80e30686f3a6cf97fecbc50a930f9ae84bcf37417c6eac0e578c70a0c7100"
+    },
+    {
+      "archive": "subfiles/005.zip",
+      "original_path": ".github/workflows/arm64-matrix.yml",
+      "original_bytes": 917,
+      "nested_archive_bytes": 441832,
+      "original_sha256": "be8cea68f8df4a0f1d816667eaadc8250382b42a24db451bac0c46f38bd8f47e"
+    },
+    {
+      "archive": "subfiles/006.zip",
+      "original_path": ".github/workflows/hololens-lod.yml",
+      "original_bytes": 509,
+      "nested_archive_bytes": 441424,
+      "original_sha256": "b3f984b97d60d567363bcab6e68d59ff7d765bcecbb79d56612c619cf9864f01"
+    },
+    {
+      "archive": "subfiles/007.zip",
+      "original_path": "docs/AI_GRAPHICS.md",
+      "original_bytes": 592,
+      "nested_archive_bytes": 441477,
+      "original_sha256": "c573f225669d69e0d4b39abfe4075c5a053d7f9a89a09c76b6d940a53070b47e"
+    },
+    {
+      "archive": "subfiles/008.zip",
+      "original_path": "docs/ANCHOR_PERSISTENCE.md",
+      "original_bytes": 548,
+      "nested_archive_bytes": 441447,
+      "original_sha256": "92f2f284e7d4cbb9f18e40d0893cf5970ae00850da7f0071ad4dbb3c32f87fa5"
+    },
+    {
+      "archive": "subfiles/009.zip",
+      "original_path": "docs/ENTRA_TEST_GUIDE.md",
+      "original_bytes": 557,
+      "nested_archive_bytes": 441452,
+      "original_sha256": "6de5c3c0f42a9ecfbebc86515748edaf59bcc0a42cc34da027d72c2ad3612583"
+    },
+    {
+      "archive": "subfiles/010.zip",
+      "original_path": "docs/HOLOLENS_DEVICE_TESTS.md",
+      "original_bytes": 650,
+      "nested_archive_bytes": 441555,
+      "original_sha256": "4aaefff3bb5eda19154fdf11e6103feb81300cfe171955e45207e68f9ccc0774"
+    },
+    {
+      "archive": "subfiles/011.zip",
+      "original_path": "docs/LOD_DESIGN.md",
+      "original_bytes": 401,
+      "nested_archive_bytes": 441284,
+      "original_sha256": "6eda31c0a707d3abca1c0b50630a08ff6dc54b1e73cf443c4572dbb6f84815a4"
+    },
+    {
+      "archive": "subfiles/012.zip",
+      "original_path": "docs/MOLA_REAL_TEST.md",
+      "original_bytes": 611,
+      "nested_archive_bytes": 441502,
+      "original_sha256": "97ad1620878bda69a6bc2a94282944bfd25af9f9df1582c59b9d0a7e5d58e661"
+    },
+    {
+      "archive": "subfiles/013.zip",
+      "original_path": "docs/NATIVE_PERSISTENCE.md",
+      "original_bytes": 572,
+      "nested_archive_bytes": 441471,
+      "original_sha256": "5aee3ff4041ab90fbb756f8df5fc8adbb3dc9e4b6cde76ffd6f0932e7e950904"
+    },
+    {
+      "archive": "subfiles/014.zip",
+      "original_path": "docs/OPENXR_ANCHORS.md",
+      "original_bytes": 448,
+      "nested_archive_bytes": 441339,
+      "original_sha256": "e97ec0720ef83ecabfd13bb0263af64201dfba6ae98716e58dc2f74553bc338c"
+    },
+    {
+      "archive": "subfiles/015.zip",
+      "original_path": "docs/REAL_MOLA_RUNBOOK.md",
+      "original_bytes": 806,
+      "nested_archive_bytes": 441703,
+      "original_sha256": "3f8ed9bb793eab317d0cb65c868ae4002599f7a90c303b0077761c194a92f189"
+    },
+    {
+      "archive": "subfiles/016.zip",
+      "original_path": "docs/XBOX_HOLOLENS_ARCHITECTURE.md",
+      "original_bytes": 1163,
+      "nested_archive_bytes": 442078,
+      "original_sha256": "480ffde41ff6d96d20a4eae335c44055b9875fed2d5f706158896f6138b7155b"
+    },
+    {
+      "archive": "subfiles/017.zip",
+      "original_path": "native/arm64/terrain_sum.S",
+      "original_bytes": 276,
+      "nested_archive_bytes": 441175,
+      "original_sha256": "9b5f7cab64e69217a7bcfb5c1aca24eeb840142d115adaeb139d5bef426b4743"
+    },
+    {
+      "archive": "subfiles/018.zip",
+      "original_path": "native/arm64/terrain_sum_test.c",
+      "original_bytes": 294,
+      "nested_archive_bytes": 441203,
+      "original_sha256": "a8e80a45d1e351cb9aa5f6e28430f6e3231f851009e6e58ec358f1de35e34997"
+    },
+    {
+      "archive": "subfiles/019.zip",
+      "original_path": "native/openxr/CMakeLists.txt",
+      "original_bytes": 345,
+      "nested_archive_bytes": 441248,
+      "original_sha256": "f304941de986bc75dc9f8300b71da201b82911120c989c5ad6195d362c2fcc8a"
+    },
+    {
+      "archive": "subfiles/020.zip",
+      "original_path": "native/openxr/anchor_manager.cpp",
+      "original_bytes": 2246,
+      "nested_archive_bytes": 443157,
+      "original_sha256": "2b2555b0dafbd3221941b4e923194d6a4829d557016073b9c65a9545cb93791a"
+    },
+    {
+      "archive": "subfiles/021.zip",
+      "original_path": "native/openxr/anchor_manager.hpp",
+      "original_bytes": 834,
+      "nested_archive_bytes": 441745,
+      "original_sha256": "43ec0ff65734506df8c4c8ca8e8b59177c375f8921f0afc7abbf1e424c73cf0e"
+    },
+    {
+      "archive": "subfiles/022.zip",
+      "original_path": "native/openxr/persistent_anchor_store.cpp",
+      "original_bytes": 2287,
+      "nested_archive_bytes": 443216,
+      "original_sha256": "46bcba6f0e370727d92fabf6a9475721deb43e3ae3b4becb79645632fa5a0634"
+    },
+    {
+      "archive": "subfiles/023.zip",
+      "original_path": "native/openxr/persistent_anchor_store.hpp",
+      "original_bytes": 956,
+      "nested_archive_bytes": 441885,
+      "original_sha256": "65720c9a4ced1f0b5ba4c1e13991b8d746794660cc52d484aca8f698f6dd3261"
+    },
+    {
+      "archive": "subfiles/024.zip",
+      "original_path": "quantum/agents/AgentCoin.qs",
+      "original_bytes": 194,
+      "nested_archive_bytes": 441095,
+      "original_sha256": "5254eb9cb531004d298758bf274315e17080fcc86b1b278a97176a3bc39e89e3"
+    },
+    {
+      "archive": "subfiles/025.zip",
+      "original_path": "quantum/agents/EntangledCoordination.qs",
+      "original_bytes": 253,
+      "nested_archive_bytes": 441178,
+      "original_sha256": "eb3799c9a75e8c1fb8d18fd35c3d21ba155b21ea85ed7bc5d349381912266d97"
+    },
+    {
+      "archive": "subfiles/026.zip",
+      "original_path": "scripts/build-arm64.ps1",
+      "original_bytes": 352,
+      "nested_archive_bytes": 441245,
+      "original_sha256": "3b5a893589b88f4554753adf3603c12230155d84fd885a7944cfae621795b20d"
+    },
+    {
+      "archive": "subfiles/027.zip",
+      "original_path": "scripts/build-arm64.sh",
+      "original_bytes": 256,
+      "nested_archive_bytes": 441147,
+      "original_sha256": "a886c4ada1c3a856f4cd4bdeac0fa118c96a19e28ee33d75b4312515e5978aee"
+    },
+    {
+      "archive": "subfiles/028.zip",
+      "original_path": "scripts/test-hololens.ps1",
+      "original_bytes": 412,
+      "nested_archive_bytes": 441309,
+      "original_sha256": "7ae6d6f9b76ff7797000e937c1066d7c7b157f5f4a033d38cdc7933fb0f752ec"
+    },
+    {
+      "archive": "subfiles/029.zip",
+      "original_path": "tests/device/device_manifest.schema.json",
+      "original_bytes": 364,
+      "nested_archive_bytes": 441291,
+      "original_sha256": "6b43313245ae66796a39be990ea159bcea6e700b985197d70102818ef225e592"
+    },
+    {
+      "archive": "subfiles/030.zip",
+      "original_path": "tests/device/sample_capture.json",
+      "original_bytes": 179,
+      "nested_archive_bytes": 441090,
+      "original_sha256": "0d3960dab69e9cb7e416f9fa613c7a420ba9139345ac95851491aa08b08ce892"
+    },
+    {
+      "archive": "subfiles/031.zip",
+      "original_path": "tests/device/test_validate_capture.py",
+      "original_bytes": 747,
+      "nested_archive_bytes": 441668,
+      "original_sha256": "361676ff5dee6a10f01b14983faf55fb43a398f942394761482a2c3d1a668efe"
+    },
+    {
+      "archive": "subfiles/032.zip",
+      "original_path": "tests/device/validate_capture.py",
+      "original_bytes": 933,
+      "nested_archive_bytes": 441844,
+      "original_sha256": "551b38e9ea87423bb60dd8844ffda93ae923eff2dfe2966157c56a17f6e4b228"
+    },
+    {
+      "archive": "subfiles/033.zip",
+      "original_path": "tests/device/__pycache__/test_validate_capture.cpython-312.pyc",
+      "original_bytes": 2192,
+      "nested_archive_bytes": 443163,
+      "original_sha256": "088a27ce37097a43840c5b1fd685366375060a5c22d018b670b8863089f870ec"
+    },
+    {
+      "archive": "subfiles/034.zip",
+      "original_path": "tests/device/__pycache__/validate_capture.cpython-312.pyc",
+      "original_bytes": 1860,
+      "nested_archive_bytes": 442821,
+      "original_sha256": "d17089052949825b9a5472e19fbddb4f4970a898f1d272842e2c56dea124f145"
+    },
+    {
+      "archive": "subfiles/035.zip",
+      "original_path": "tests/entra/test_config.py",
+      "original_bytes": 158,
+      "nested_archive_bytes": 441057,
+      "original_sha256": "412e4b3c4a4b6450274a54964115787439c0c6d96af8f64e1bf3f42f8eed36ae"
+    },
+    {
+      "archive": "subfiles/036.zip",
+      "original_path": "tests/entra/test_live_gateway.py",
+      "original_bytes": 1042,
+      "nested_archive_bytes": 441953,
+      "original_sha256": "d0172429f673ec2282ff474a56902bf356944d5e5168757aecc434962101a4de"
+    },
+    {
+      "archive": "subfiles/037.zip",
+      "original_path": "tests/entra/__pycache__/test_config.cpython-312.pyc",
+      "original_bytes": 698,
+      "nested_archive_bytes": 441647,
+      "original_sha256": "40b1dc2b13ac679f71ca3f4a4b4899c934eeb736c81c4f4deac02f208411cd16"
+    },
+    {
+      "archive": "subfiles/038.zip",
+      "original_path": "tests/entra/__pycache__/test_live_gateway.cpython-312.pyc",
+      "original_bytes": 3130,
+      "nested_archive_bytes": 444091,
+      "original_sha256": "d8832f145902cd468be2d5dce075289ec089e9596a35e910000b14d96ee86ea2"
+    },
+    {
+      "archive": "subfiles/039.zip",
+      "original_path": "tests/mola/real_raster_verifier.py",
+      "original_bytes": 1102,
+      "nested_archive_bytes": 442017,
+      "original_sha256": "3b9f0bb7998ea64be8b9f7a8e8162386e60bb9c6215935e26967966374b6af02"
+    },
+    {
+      "archive": "subfiles/040.zip",
+      "original_path": "tests/mola/test_real_mola_optin.py",
+      "original_bytes": 682,
+      "nested_archive_bytes": 441597,
+      "original_sha256": "4179f5dc6acec3f756b248a900536c498cc1ffaa23d079f985515fd710afeac0"
+    },
+    {
+      "archive": "subfiles/041.zip",
+      "original_path": "tests/mola/test_real_raster_verifier.py",
+      "original_bytes": 639,
+      "nested_archive_bytes": 441564,
+      "original_sha256": "e3d525a5669ee9a936575b8718331622a42744ea6e48fec80af353b6a31f3bee"
+    },
+    {
+      "archive": "subfiles/042.zip",
+      "original_path": "tests/mola/__pycache__/real_raster_verifier.cpython-312.pyc",
+      "original_bytes": 2710,
+      "nested_archive_bytes": 443675,
+      "original_sha256": "eab2a675f99972a49cce4515a94f4f3503827112389d495caceb2c1332bf30f7"
+    },
+    {
+      "archive": "subfiles/043.zip",
+      "original_path": "tests/mola/__pycache__/test_real_mola_optin.cpython-312.pyc",
+      "original_bytes": 2203,
+      "nested_archive_bytes": 443168,
+      "original_sha256": "a601a99805ac52c5df7897e78a063e1b037aaec7397862b769f50377216cf12c"
+    },
+    {
+      "archive": "subfiles/044.zip",
+      "original_path": "tests/mola/__pycache__/test_real_raster_verifier.cpython-312.pyc",
+      "original_bytes": 2307,
+      "nested_archive_bytes": 443282,
+      "original_sha256": "06417f530feab2a96bd18a7e2f0cc920349f56582f323a5e0d910ca8d190f621"
+    },
+    {
+      "archive": "subfiles/045.zip",
+      "original_path": "web/agents/immersive-agents.mjs",
+      "original_bytes": 1037,
+      "nested_archive_bytes": 441946,
+      "original_sha256": "e9609044367ee1058908cb9ae8547750d33ad394d17fbb1c9b01f4779a9ee229"
+    },
+    {
+      "archive": "subfiles/046.zip",
+      "original_path": "web/mola/adaptive-stitching.mjs",
+      "original_bytes": 1310,
+      "nested_archive_bytes": 442219,
+      "original_sha256": "cb67d829b166ca58c4fabf3be6d418a4f87fdc0472742f3b740f7ca0fbb6596f"
+    },
+    {
+      "archive": "subfiles/047.zip",
+      "original_path": "web/mola/lod-cache.mjs",
+      "original_bytes": 567,
+      "nested_archive_bytes": 441458,
+      "original_sha256": "81072dcb5c3903f7ee38f7c0085a07ccdc8f69eeab5b040444d1b22d943dc351"
+    },
+    {
+      "archive": "subfiles/048.zip",
+      "original_path": "web/mola/lod.mjs",
+      "original_bytes": 864,
+      "nested_archive_bytes": 441743,
+      "original_sha256": "30143529552f7c79e7df115df958ef9bf414011cf0a043d355aaa9e752e2e44f"
+    },
+    {
+      "archive": "subfiles/049.zip",
+      "original_path": "web/mola/metadata.mjs",
+      "original_bytes": 440,
+      "nested_archive_bytes": 441329,
+      "original_sha256": "c75c2636a89194c44f6baee18aaefde0ed55261d4b487aff4ae89364c4a61e09"
+    },
+    {
+      "archive": "subfiles/050.zip",
+      "original_path": "web/mola/stitching.mjs",
+      "original_bytes": 1228,
+      "nested_archive_bytes": 442119,
+      "original_sha256": "e8b4fc249a858194919b9a9035c695abe0c6de2b5fb502ef9b97963e81f62325"
+    },
+    {
+      "archive": "subfiles/051.zip",
+      "original_path": "web/mola/terrain-renderer.mjs",
+      "original_bytes": 703,
+      "nested_archive_bytes": 441608,
+      "original_sha256": "c50a4e07c41d9a96fb2291f09fed6078310d79fa654a0dbc95da586cb4931bd5"
+    },
+    {
+      "archive": "subfiles/052.zip",
+      "original_path": "web/mola/tiles.mjs",
+      "original_bytes": 1455,
+      "nested_archive_bytes": 442338,
+      "original_sha256": "ff2bcb2278504f30abb7a8cee13aaf176fa068b54222283dd56274a6cec17a12"
+    },
+    {
+      "archive": "subfiles/053.zip",
+      "original_path": "web/shaders/terrain.frag.glsl",
+      "original_bytes": 310,
+      "nested_archive_bytes": 441215,
+      "original_sha256": "4e219769e4f3015cd1c271dd1a11c77aec2baa8ad88a51b75ca19aa872f4877e"
+    },
+    {
+      "archive": "subfiles/054.zip",
+      "original_path": "web/shaders/terrain.vert.glsl",
+      "original_bytes": 307,
+      "nested_archive_bytes": 441212,
+      "original_sha256": "0922833ebac152967f02bf147a17547e96ea18ca0fbd63360bd337fdf4e9fc69"
+    },
+    {
+      "archive": "subfiles/055.zip",
+      "original_path": "web/tests/adaptive-stitching.test.mjs",
+      "original_bytes": 568,
+      "nested_archive_bytes": 441489,
+      "original_sha256": "ff0fcd0fa9f7353efbb3efd62a396295e31250c1b5290e0b78a6158b6a3ed1db"
+    },
+    {
+      "archive": "subfiles/056.zip",
+      "original_path": "web/tests/anchor-persistence.test.mjs",
+      "original_bytes": 802,
+      "nested_archive_bytes": 441723,
+      "original_sha256": "f140f1b216a04f1df796858f380e7c0cacf286fc7f46cd956e2a5b9946231383"
+    },
+    {
+      "archive": "subfiles/057.zip",
+      "original_path": "web/tests/camera.test.mjs",
+      "original_bytes": 546,
+      "nested_archive_bytes": 441443,
+      "original_sha256": "fc46581d45a5c5fc25a6ae5a476b427d1a3196b1949adb556f0d337f2cbad7e0"
+    },
+    {
+      "archive": "subfiles/058.zip",
+      "original_path": "web/tests/immersive-agents.test.mjs",
+      "original_bytes": 595,
+      "nested_archive_bytes": 441512,
+      "original_sha256": "c0ae3b7375fd8379648096bcc3f9aa96870794ba12463b8cfe06b3c1c795b314"
+    },
+    {
+      "archive": "subfiles/059.zip",
+      "original_path": "web/tests/lod.test.mjs",
+      "original_bytes": 842,
+      "nested_archive_bytes": 441733,
+      "original_sha256": "971c4856ceb7df4d660bfd3d0a30fc532a8a565b6b216a9a64428893b7093e0a"
+    },
+    {
+      "archive": "subfiles/060.zip",
+      "original_path": "web/tests/stitching.test.mjs",
+      "original_bytes": 478,
+      "nested_archive_bytes": 441381,
+      "original_sha256": "95ad70cb5bc0d132f17dd984847e182fe589550c7dfc62a04fee8aa70f76b5b5"
+    },
+    {
+      "archive": "subfiles/061.zip",
+      "original_path": "web/tests/tiles.test.mjs",
+      "original_bytes": 602,
+      "nested_archive_bytes": 441497,
+      "original_sha256": "e4c1764d710fbdaa0bb6db97a2e40176d41277bb2fe3be2942f87e93849be092"
+    },
+    {
+      "archive": "subfiles/062.zip",
+      "original_path": "web/xr/anchor-persistence.mjs",
+      "original_bytes": 1117,
+      "nested_archive_bytes": 442022,
+      "original_sha256": "d0630db38e970d38c4f20fedb244198b81c536fdbf8e077eea44cb4dcd9582c6"
+    },
+    {
+      "archive": "subfiles/063.zip",
+      "original_path": "web/xr/anchors.mjs",
+      "original_bytes": 308,
+      "nested_archive_bytes": 441191,
+      "original_sha256": "2bb5b3390e4c8fe011fd4080130f7aebb242b07f5b9a989f9f4c7c8026fd0f8e"
+    },
+    {
+      "archive": "subfiles/064.zip",
+      "original_path": "web/xr/camera-modes.mjs",
+      "original_bytes": 267,
+      "nested_archive_bytes": 441160,
+      "original_sha256": "6a12a66c64ef89577291fdff0ac2fd9be7b669d8805bb073583653ab97c7586f"
+    },
+    {
+      "archive": "subfiles/065.zip",
+      "original_path": "web/xr/session.mjs",
+      "original_bytes": 762,
+      "nested_archive_bytes": 441645,
+      "original_sha256": "73ae3f127c43ac9e7a65a1c61790830c1ce204ec8f09241e7583754e0edeaf9a"
+    }
+  ]
+}
