@@ -1,0 +1,1 @@
+namespace Zenith.Core.XR;public record ComfortSettings(double MaxSpeed,double SnapTurnDegrees,bool Vignette){public void Validate(){if(MaxSpeed<=0||MaxSpeed>5||SnapTurnDegrees<0||SnapTurnDegrees>90)throw new ArgumentOutOfRangeException();}}
